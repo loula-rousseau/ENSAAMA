@@ -6,6 +6,3 @@
 
 ### WHAT A MESS !
 * [Cabinet de curiosité-WHAT A MESS !](./cabinet_TEST.html)
-
-### WHAT A MESS !
-* [Cabinet de curiosité-WHAT A MESS !](./cabinet_TEST.html)
