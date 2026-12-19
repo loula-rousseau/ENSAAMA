@@ -1,0 +1,22 @@
+#audio {
+    position: absolute;
+    left: 10px;
+    bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#contexte,
+#idBouton {
+    height: 30rem;  
+}
+
+/* Style spécifique pour le paragraphe audio sans interférence globale */
+p.audio-text{
+    font-size: 0.8rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+    color: #ffffff !important;
+}
